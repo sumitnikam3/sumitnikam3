@@ -1,69 +1,131 @@
-<h1 align="center">Hi, I'm Sumit Nikam 👋</h1>
-<h3 align="center">.NET Full Stack Developer · C# · ASP.NET Core · Angular · Microservices</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:06b6d4&height=190&section=header&text=Sumit%20Nikam&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=.NET%20Full%20Stack%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Sumit Nikam" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://sumitnikam3.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4F46E5&center=true&vCenter=true&width=720&lines=I+build+enterprise+CRM+%26+recruitment+platforms;C%23+%C2%B7+ASP.NET+Core+%C2%B7+Angular+%C2%B7+Microservices;Search+API%3A+1%E2%80%935+minutes+%E2%86%92+300%E2%80%93600+ms;From+requirement+to+production" alt="Typing intro">
+  </a>
+</p>
 
 <p align="center">
   <a href="https://sumitnikam3.github.io"><img src="https://img.shields.io/badge/Portfolio-sumitnikam3.github.io-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/sumit-nikam-a41298212"><img src="https://img.shields.io/badge/LinkedIn-Sumit%20Nikam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:sumitnikamofficial@gmail.com"><img src="https://img.shields.io/badge/Email-sumitnikamofficial@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/sumit-nikam-a41298212"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:sumitnikamofficial@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-### 👨‍💻 About me
+## 👨‍💻 About me
 
-- 💼 **Associate Engineer (.NET Full Stack Developer)** at **TEBillion System Pvt. Ltd. (Ardent Group)**, Mumbai
-- 🏗️ I build enterprise **CRM** and **recruitment / ATS** platforms end to end: requirements, API design, Angular UI, database design, integrations, deployment and production support
-- ⚡ Took a production search API from **1–5 minutes to 300–600 ms** for **450+ users** by moving from regex queries to **MongoDB Atlas Search**
-- 🧩 Built **10+ REST and gRPC microservices** behind an **Ocelot API Gateway**, plus **Angular micro-apps**
-- 🔀 Designed a configurable **JSON field-mapping engine** that turns external payloads into CRM objects
-- 🎓 PG-DAC, **C-DAC Mumbai** · B.E., SPPU
+I'm an **Associate Engineer (.NET Full Stack Developer)** at **TEBillion System Pvt. Ltd. (Ardent Group)**, Mumbai. I build and run two enterprise products, a **CRM platform** and a **recruitment / ATS platform**, and I own features end to end: requirements, API design, Angular UI, database design, integrations, deployment and production support.
 
----
-
-### 🛠️ Tech stack
-
-**Backend**<br>
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET%2010%20%2F%208-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core%20Web%20API-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-0f172a?style=flat-square)
-![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square)
-![Ocelot](https://img.shields.io/badge/Ocelot%20API%20Gateway-334155?style=flat-square)
-![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square)
-![Hangfire](https://img.shields.io/badge/Hangfire-1e3a8a?style=flat-square)
-![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square)
-
-**Frontend**<br>
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Databases**<br>
-![MongoDB](https://img.shields.io/badge/MongoDB%20%2B%20Atlas%20Search-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Cloud & tools**<br>
-![AWS](https://img.shields.io/badge/AWS%20(S3%2C%20EC2%2C%20CloudWatch)-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![IIS](https://img.shields.io/badge/IIS-0078D4?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+```csharp
+public class SumitNikam : FullStackDeveloper
+{
+    public string Role      => ".NET Full Stack Developer @ TEBillion (Ardent Group)";
+    public string Location  => "Mumbai, India";
+    public string[] Backend  => new[] { "C#", ".NET 10 / 8", "ASP.NET Core Web API", "Microservices", "gRPC", "Ocelot" };
+    public string[] Frontend => new[] { "Angular", "TypeScript", "RxJS", "React" };
+    public string[] Data     => new[] { "MongoDB + Atlas Search", "SQL Server", "MySQL" };
+    public string Education  => "PG-DAC, C-DAC Mumbai · B.E., SPPU";
+}
+```
 
 ---
 
-### 🚀 Featured projects
+## 🏆 Highlights
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Sentinel: Real-Time Fraud Detection**](https://github.com/sumitnikam3/fraud-detection-poc) | Live monitoring dashboard that scores transactions with ML.NET anomaly detection plus explainable risk rules, and pushes alerts in real time | ASP.NET Core 8, Angular 18, ML.NET, SignalR, MongoDB, xUnit |
-| [**Portfolio website**](https://github.com/sumitnikam3/sumitnikam3.github.io) | My personal portfolio, live at [sumitnikam3.github.io](https://sumitnikam3.github.io) | HTML, CSS, JavaScript, GitHub Pages |
-| [**Bhatkanti: Soul Explorer**](https://github.com/sumitnikam3/Bhatkanti-soul-explorer) | Tourism and travel booking app: destinations, packages and user management | ASP.NET Core Web API, React, SQL Server, EF Core |
-| [**Online Tiffin Service**](https://github.com/sumitnikam3/Online_Tiffin_Services) | Meal subscription and order management platform | MongoDB, Express, React, Node.js |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ 100×+ faster search</h3>
+      Rebuilt a production CRM search API with <b>MongoDB Atlas Search</b>. Response time went from <b>1–5 minutes to 300–600 ms</b> for <b>450+ users</b>.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔀 Config-driven integrations</h3>
+      Designed a <b>JSON field-mapping engine</b> that stores source and destination paths in the database, so a new data source needs configuration instead of new code.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧩 Microservices & micro-apps</h3>
+      <b>REST and gRPC</b> services behind an <b>Ocelot API Gateway</b>, custom middleware for logging and errors, and independent <b>Angular micro-apps</b>.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤝 Recruitment platform features</h3>
+      Integrated <b>Daxtra</b> resume parsing, <b>DocuSeal</b> e-signatures, <b>MFA</b> and <b>AWS S3</b> document storage, with <b>Hangfire</b> background jobs.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,react,js,html,css&perline=8" alt="Languages and frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,aws,git,github,postman,visualstudio,vscode&perline=8" alt="Databases and tools">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ASP.NET%20Core%20Web%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+  <img src="https://img.shields.io/badge/Microservices-0f172a?style=flat-square">
+  <img src="https://img.shields.io/badge/gRPC-244c5a?style=flat-square">
+  <img src="https://img.shields.io/badge/Ocelot%20API%20Gateway-334155?style=flat-square">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white">
+  <img src="https://img.shields.io/badge/Atlas%20Search-47A248?style=flat-square&logo=mongodb&logoColor=white">
+  <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square">
+  <img src="https://img.shields.io/badge/Hangfire-1e3a8a?style=flat-square">
+  <img src="https://img.shields.io/badge/SignalR-512BD4?style=flat-square">
+  <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white">
+  <img src="https://img.shields.io/badge/IIS-0078D4?style=flat-square">
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white">
+</p>
+
+---
+
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sumitnikam3/fraud-detection-poc">🛡️ Sentinel: Real-Time Fraud Detection</a></h3>
+      Live monitoring dashboard that scores transactions with <b>ML.NET</b> anomaly detection plus explainable risk rules and pushes alerts instantly over <b>SignalR</b>.<br><br>
+      <img src="https://img.shields.io/badge/ASP.NET%20Core%208-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+      <img src="https://img.shields.io/badge/Angular%2018-DD0031?style=flat-square&logo=angular&logoColor=white">
+      <img src="https://img.shields.io/badge/ML.NET-512BD4?style=flat-square">
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
+      <img src="https://img.shields.io/badge/xUnit-tested-16a34a?style=flat-square">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://sumitnikam3.github.io">🌐 Portfolio website</a></h3>
+      My personal portfolio with experience, impact and tech stack. Responsive and hosted on GitHub Pages.<br><br>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+      <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sumitnikam3/Bhatkanti-soul-explorer">🧭 Bhatkanti: Soul Explorer</a></h3>
+      Tourism and travel booking web app with destination discovery, package booking and user management.<br><br>
+      <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+      <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white">
+      <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sumitnikam3/Online_Tiffin_Services">🍱 Online Tiffin Service</a></h3>
+      Meal subscription and order management platform with daily menus, delivery scheduling and subscriptions.<br><br>
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -72,4 +134,8 @@
   <a href="https://sumitnikam3.github.io">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/sumit-nikam-a41298212">LinkedIn</a> ·
   <a href="mailto:sumitnikamofficial@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:4f46e5&height=110&section=footer" width="100%">
 </p>
