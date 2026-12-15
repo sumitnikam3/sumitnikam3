@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://sumitnikam3.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4F46E5&center=true&vCenter=true&width=720&lines=I+build+enterprise+CRM+%26+recruitment+platforms;C%23+%C2%B7+ASP.NET+Core+%C2%B7+Angular+%C2%B7+Microservices;Search+API%3A+1%E2%80%935+minutes+%E2%86%92+300%E2%80%93600+ms;From+requirement+to+production" alt="Typing intro">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4F46E5&center=true&vCenter=true&width=720&lines=I+build+enterprise+CRM+%26+recruitment+platforms;C%23+%C2%B7+ASP.NET+Core+%C2%B7+Angular+%C2%B7+Microservices;Search+API%3A+1%E2%80%935+minutes+%E2%86%92+300%E2%80%93600+ms;Building+AI+apps+with+.NET+%2B+Gemini+%2B+RAG;From+requirement+to+production" alt="Typing intro">
   </a>
 </p>
 
@@ -88,6 +88,26 @@ public class SumitNikam : FullStackDeveloper
 ## 🚀 Featured projects
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://sumitnikam3.github.io/ai-recruitment-assistant/">🤖 RecruitAI: AI Recruitment Assistant</a></h3>
+      <a href="https://sumitnikam3.github.io/ai-recruitment-assistant/"><img src="https://img.shields.io/badge/LIVE%20DEMO-22c55e?style=flat-square"></a> <a href="https://github.com/sumitnikam3/ai-recruitment-assistant"><img src="https://img.shields.io/badge/code-181717?style=flat-square&logo=github"></a><br><br>
+      Ranks resumes against a job description using <b>embeddings + MongoDB Atlas Vector Search</b>, then an LLM explains each match: score, strengths, gaps and interview questions. Includes <b>RAG</b> Q&amp;A across candidates.<br><br>
+      <img src="https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+      <img src="https://img.shields.io/badge/Angular%2020-DD0031?style=flat-square&logo=angular&logoColor=white">
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Atlas%20Vector%20Search-47A248?style=flat-square&logo=mongodb&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://sumitnikam3.github.io">💬 Ask Sumit: AI portfolio assistant</a></h3>
+      <a href="https://sumitnikam3.github.io"><img src="https://img.shields.io/badge/LIVE%20DEMO-22c55e?style=flat-square"></a> <a href="https://github.com/sumitnikam3/ask-sumit-api"><img src="https://img.shields.io/badge/code-181717?style=flat-square&logo=github"></a><br><br>
+      A chatbot on my portfolio that answers recruiters' questions about my experience, grounded only in my profile. It has rate limiting, CORS and prompt-injection guardrails.<br><br>
+      <img src="https://img.shields.io/badge/.NET%208%20Minimal%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+      <img src="https://img.shields.io/badge/xUnit-tested-16a34a?style=flat-square">
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/sumitnikam3/fraud-detection-poc">🛡️ Sentinel: Real-Time Fraud Detection</a></h3>
